@@ -11,8 +11,7 @@ Python code and complexity. Each video is about 1.5–2 minutes.
 - 💻 This repo: the [Manim](https://www.manim.community/) scene code and
   narration scripts behind every video.
 
-> **Disclosure.** This is a personal study project made with AI assistance
-> (animation code, narration scripts, and editing). The narration is
+> **Disclosure.** This is a personal study project. The narration is
 > **Kokoro (af_heart)**, a generic synthetic English voice (Apache-2.0) —
 > it is not my voice and is not a clone or imitation of it. Problem
 > statements are paraphrased in my own words, with my own examples and code.
