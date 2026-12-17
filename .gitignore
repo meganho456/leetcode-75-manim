@@ -1,0 +1,21 @@
+# Manim render output
+media/
+partial_movie_files/
+
+# Rendered / narration media (videos live on YouTube)
+*.mp4
+*.mp3
+*.wav
+*.mov
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
